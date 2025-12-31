@@ -1,0 +1,24 @@
+<resources>
+    <!--
+    TODO: Before you run your application, you need a Google Maps API key.
+
+    To get one, follow this link, follow the directions and press "Create" at the end:
+
+    https://console.developers.google.com/flows/enableapi?apiid=maps_android_backend&keyType=CLIENT_SIDE_ANDROID&r=92:47:B1:EC:BE:60:30:41:60:A0:70:73:D0:94:33:FC:FB:42:01:A5%3Bio.stampii.www.stampii
+
+    You can also add your credentials to an existing key, using these values:
+
+    Package name:
+    92:47:B1:EC:BE:60:30:41:60:A0:70:73:D0:94:33:FC:FB:42:01:A5
+
+    SHA-1 certificate fingerprint:
+    92:47:B1:EC:BE:60:30:41:60:A0:70:73:D0:94:33:FC:FB:42:01:A5
+
+    Alternatively, follow the directions here:
+    https://developers.google.com/maps/documentation/android/start#get-key
+
+    Once you have your key (it starts with "AIza"), replace the "google_maps_key"
+    string in this file.
+    -->
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyDps0l9Wq9T_6lGnY8Sl0f61adH1VJDTEY</string>
+</resources>

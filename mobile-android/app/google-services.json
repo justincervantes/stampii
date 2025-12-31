@@ -1,0 +1,143 @@
+{
+  "project_info": {
+    "project_number": "1020324968723",
+    "firebase_url": "https://medallion-a9d2b.firebaseio.com",
+    "project_id": "medallion-a9d2b",
+    "storage_bucket": "medallion-a9d2b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020324968723:android:2e48a5606f9c911a",
+        "android_client_info": {
+          "package_name": "com.example.justin.medallionvendor1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1020324968723-kjj2oospmtj9c5v4r0q73lj7rt5ugvsr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.justin.medallionvendor1",
+            "certificate_hash": "3fa546f20e32ecf233e79447860deabece5ef1ef"
+          }
+        },
+        {
+          "client_id": "1020324968723-n37rs65r3bodc36ofvgfto7qto4vtkgr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD-ofR0gPi3PT-Y_vh2l5nD7VzdTPhdCU"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1020324968723-n37rs65r3bodc36ofvgfto7qto4vtkgr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020324968723:android:043b8ddc0e9dbf89",
+        "android_client_info": {
+          "package_name": "com.example.justin.tg_vendor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1020324968723-tcui561bl8memlgvpkllsqj1uqa0f5d9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.justin.tg_vendor",
+            "certificate_hash": "3fa546f20e32ecf233e79447860deabece5ef1ef"
+          }
+        },
+        {
+          "client_id": "1020324968723-n37rs65r3bodc36ofvgfto7qto4vtkgr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD-ofR0gPi3PT-Y_vh2l5nD7VzdTPhdCU"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1020324968723-n37rs65r3bodc36ofvgfto7qto4vtkgr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020324968723:android:3153bd746e1303cb",
+        "android_client_info": {
+          "package_name": "io.stampii.www.stampii"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1020324968723-8fot10mjs827pn5u7pf9dc268e9p6tj6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "io.stampii.www.stampii",
+            "certificate_hash": "1309534005a08e0310fb007a1ac425c6fcf0dfe4"
+          }
+        },
+        {
+          "client_id": "1020324968723-n37rs65r3bodc36ofvgfto7qto4vtkgr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD-ofR0gPi3PT-Y_vh2l5nD7VzdTPhdCU"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1020324968723-n37rs65r3bodc36ofvgfto7qto4vtkgr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
